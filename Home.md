@@ -31,3 +31,5 @@ once user signs in, make request to edge functions:
 Authorization: Bearer <user session>
 
 [Querying Joins and Nested tables | Supabase Docs](https://supabase.com/docs/guides/database/joins-and-nesting)
+
+konami99@hotmail.com
